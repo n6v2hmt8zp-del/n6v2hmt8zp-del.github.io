@@ -1,1 +1,2 @@
-# n6v2hmt8zp-del.github.io
+# Baba Book
+A personal, single-user app that saves audio recordings to its owner's own Google Drive.
